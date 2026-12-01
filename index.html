@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GPA Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Grade-Point-Average(GPA) Calculator</h1>
+    <div id="details-desc">
+        <span>Course Name (Optional)</span>
+        <span>Letter Grade (Semester)</span>
+        <span>Credits (Semester)</span>
+        <span>Course GPA Scale</span>
+    </div>
+    <div id="list">
+        <div class="details">
+            <input type="text" class="name" placeholder="Ex: SM1 Physics">
+            <select class="grade" required>
+                <option value="" disabled selected>Select a Grade</option>
+                <option value="A+">A+ (97-100)</option>
+                <option value="A">A (93-96)</option>
+                <option value="A-">A- (90-92)</option>
+                <option value="B+">B+ (87-89)</option>
+                <option value="B">B (83-86)</option>
+                <option value="B-">B- (80-82)</option>
+                <option value="C+">C+ (77-79)</option>
+                <option value="C">C (73-76)</option>
+                <option value="C-">C- (70-72)</option>
+                <option value="D+">D+ (67-69)</option>
+                <option value="D">D (63-66)</option>
+                <option value="D-">D- (60-62)</option>
+                <option value="F">F (Under 60)</option>
+            </select>
+            <input type="number" class="credits" placeholder="Credits" step="0.5" min="0" max="5" required>
+            <select class="scale" required>
+                <option value="" disabled selected>Select a GPA Scale</option>
+                <option value="4.0">Regular/On-Level (4.0)</option>
+                <option value="4.5">Honors/Advanced/Pre-AP (4.5)</option>
+                <option value="5.0">AP/Honors/Advanced/Pre-AP (5.0)</option>
+                <option value="6.0">AP/IB/Dual-Credit (6.0)</option>
+            </select>
+            <button type="button" class="del-row">Delete Course</button>
+        </div>
+    </div>
+    <button type="button" id="new-row">Add Course</button>
+    <div id="result-out">
+        <p>Weighted GPA: <span id="weighted-gpa">0.00</span></p>
+        <p>Unweighted GPA (4.0 Scale): <span id="unweighted-gpa">0.00</span></p>
+        <p>Total Credits: <span id="tot-credit">0.0</span></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
